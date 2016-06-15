@@ -1,2 +1,2 @@
-principal
-1
+* [[instalación]]:
+* 
